@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+.env  # For storing API keys securely
